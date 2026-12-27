@@ -145,7 +145,7 @@ class WikiLookup:
                         connector=aiohttp.TCPConnector(limit=12, limit_per_host=4),
                         cookie_jar=aiohttp.DummyCookieJar(),
                         headers={
-                            "User-Agent": "AstrBot-GameInfo/1.2.6 (+https://github.com/zhewang448/astrbot_plugin_gameinfo)"
+                            "User-Agent": "AstrBot-GameInfo/1.3.0 (+https://github.com/zhewang448/astrbot_plugin_gameinfo)"
                         },
                     )
                 if game == "issac":
