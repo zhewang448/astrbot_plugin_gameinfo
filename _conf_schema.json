@@ -1,8 +1,8 @@
 {
-  "browser_type": { 
-      "description": "用于网页截图的浏览器类型 (chrome 或 edge 或 firefox)", 
+  "browser_type": {
+      "description": "仅供管理员网页截图的浏览器类型 (chrome 或 edge 或 firefox)",
       "type": "string",
-      "hint": "chrome/edge/firefox", 
+      "hint": "chrome/edge/firefox",
       "default": "chrome",
       "options": ["chrome", "edge", "firefox"]
   },
@@ -13,9 +13,21 @@
         "default": ""
   },
   "keep_temp_time": {
-        "description": "保留已保存的截图的时长，单位为分钟",
+        "description": "Wiki 原网页截图和资料卡缓存时长（分钟，0 表示不复用）",
         "type": "int",
         "hint": "分钟",
         "default": 60
-}
+  },
+  "enable_getscreenshot": {
+        "description": "是否允许管理员通过 /getscreenshot 截取任意网页",
+        "type": "bool",
+        "hint": "此功能会让机器人服务器访问用户提供的网址，请仅在了解风险后开启",
+        "default": false
+  },
+  "disable_browser_sandbox": {
+        "description": "仅管理员截图：是否禁用 Chromium 浏览器沙箱",
+        "type": "bool",
+        "hint": "仅在受限容器中且浏览器无法启动时开启；会降低浏览器安全性",
+        "default": false
+  }
 }

@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify branch parity and load the test suite
+        if: github.ref == 'refs/heads/main' || hashFiles('tests/test_*.py') == ''
+        run: |
+          if [ "$GITHUB_REF" = "refs/heads/main" ]; then
+            git diff --exit-code HEAD origin/test -- . ':(exclude)tests/**'
+            test -z "$(git ls-tree --name-only HEAD tests)"
+          fi
+          git restore --source=origin/test --worktree tests
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+          cache: pip
+      - run: python -m pip install -r requirements.txt pytest ruff
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: python -m pytest -q tests
