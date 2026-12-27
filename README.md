@@ -1,6 +1,8 @@
 # 游戏 Wiki 查询 · astrbot_plugin_gameinfo
 
-**优先发送原站词条的正文长截图。** 插件先用公开目录定位条目，再展开网页的可滚动正文，校验落地地址、标题、内容和图片。遇到人机验证、缺失正文或无法截图时，才发送标有“资料摘要”的本地资料卡和原文链接。摘要也不可用时，只发送可确认的条目链接或错误提示，不把验证页当成查询结果。当前版本号沿用 **v1.2.6**，开发版变化见[更新日志](./CHANGELOG.md)。
+**优先发送原站词条的正文长截图。** 插件先用公开目录定位条目，再展开网页的可滚动正文，校验落地地址、标题、内容和图片。遇到人机验证、缺失正文或无法截图时，才发送标有“资料摘要”的本地资料卡和原文链接。摘要也不可用时，只发送可确认的条目链接或错误提示，不把验证页当成查询结果。详见[更新日志](./CHANGELOG.md)。
+
+[下载 v1.3.0 安装包](https://github.com/zhewang448/astrbot_plugin_gameinfo/releases/download/v1.3.0/astrbot_plugin_gameinfo-v1.3.0.zip) · [SHA-256 校验文件](https://github.com/zhewang448/astrbot_plugin_gameinfo/releases/download/v1.3.0/astrbot_plugin_gameinfo-v1.3.0.zip.sha256) · [版本说明](https://github.com/zhewang448/astrbot_plugin_gameinfo/releases/tag/v1.3.0)
 
 ## 指令和示例
 

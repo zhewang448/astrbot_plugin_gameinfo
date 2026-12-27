@@ -93,7 +93,7 @@ class _ChoiceFilter(SessionFilter):
     "astrbot_plugin_gameinfo",
     "bushikq",
     "查询七款游戏的 Wiki 原网页长图与资料摘要",
-    "1.2.6",
+    "1.3.0",
 )
 class FzInfoPlugin(Star):
     def __init__(self, context: Context, config: AstrBotConfig):
